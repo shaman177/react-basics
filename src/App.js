@@ -2,22 +2,20 @@ import logo from './logo.svg';
 import './App.css';
 
 function App() {
+
+  const title = 'Welcome to the blog !'
+  const link = "https://www.youtube.com/watch?v=-PTcxz4js5Y"
+
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+        <div className="component">
+          <h1>{title}</h1>
+          <p>{10405}</p>
+          <p>{Math.random()*100}</p>
+          <a href={link}>youtube</a>
+          <p>{[4,5,67,7,6]}</p>
+          <p>{"hii guys !!!!"}</p>
+        </div>
     </div>
   );
 }
