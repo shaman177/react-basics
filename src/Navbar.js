@@ -1,10 +1,17 @@
 const Navbar = () => {
     return ( 
-        <div className="Navbar">
+        <nav className="navbar">
             <h1>Dojo blog</h1>
-            <a href="/">Home</a>
-            <a href="/create">New Blog</a>
-        </div>
+            <div className="links">
+                 <a href="/">Home</a>
+                 <a href="/create" style={{
+                    backgroundColor :'#f1356d', 
+                    color : "white" ,
+                    borderRadius : '8px'
+                 }}>New Blog</a>
+            </div>
+           
+        </nav>
      );
 }
  
