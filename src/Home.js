@@ -1,17 +1,18 @@
+import { useState } from "react";
+import BlogList from "./BlogList";
+
 const Home = () => {
-    const clickHandle = (e) => {
-        console.log("hii there",e);
-    }
-    const clickAgain = (name,e) => {
-        console.log("hii" + name ,e.target);
-    }
-    return (  
-        <div className="Home">
-            <h1>HomePage</h1>
-            <button onClick={(e)=> clickAgain('shaman',e)}>click again</button>
-            <button onClick={clickHandle}>click me</button>
-        </div>
-    );
+  const [blogs, setBlogs] = useState([
+    { title: 'My new website', body: 'lorem ipsum...', author: 'mario', id: 1 },
+    { title: 'Welcome party!', body: 'lorem ipsum...', author: 'yoshi', id: 2 },
+    { title: 'Web dev top tips', body: 'lorem ipsum...', author: 'mario', id: 3 }
+  ])
+
+  return (
+    <div className="home">
+        <BlogList blogs = {blogs} title = 'All blogs !'/>
+    </div>
+  );
 }
  
 export default Home;
